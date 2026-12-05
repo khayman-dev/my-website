@@ -100,6 +100,21 @@
     .value h3 { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; margin: 0 0 8px; }
     .value p { font-size: 0.95rem; color: var(--muted); margin: 0; line-height: 1.6; }
 
+    /* Projects */
+    .project {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 28px;
+    }
+    .project h3 { font-family: var(--serif); font-weight: 600; font-size: 1.5rem; margin: 0 0 4px; }
+    .project .project-tagline { color: var(--muted); margin: 0 0 20px; }
+    .project .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 0; list-style: none; }
+    .project .tags li {
+      font-size: 0.8rem; color: var(--accent); background: var(--accent-soft);
+      border-radius: 999px; padding: 2px 12px;
+    }
+    .project .project-link { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .project .project-link:hover { text-decoration: underline; }
+
     /* Contact */
     .contact-list { list-style: none; padding: 0; margin: 0; }
     .contact-list li { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--border); }
@@ -122,6 +137,7 @@
       .hero { grid-template-columns: 1fr; gap: 24px; padding: 32px 0 48px; }
       .photo { width: 120px; height: 120px; font-size: 2rem; }
       .values { grid-template-columns: 1fr; }
+      .project { padding: 20px; }
       section { padding: 44px 0; }
     }
   </style>
@@ -133,6 +149,7 @@
       <a class="mark" href="#">Kimberly Hayman</a>
       <nav>
         <a href="#about">About</a>
+        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -167,8 +184,6 @@
 
       <p>Before that, I owned a $20M portfolio of building controllers at Honeywell, launched industrial cellular routers at Digi International, and helped equipment makers bring connected products to market at Exosite. I spent fourteen years at Trane, where I brought the company's first mobile app for building automation to market (and was named on five U.S. patents for it) and led a team of business analysts and UX architects for a decade.</p>
 
-      <p>On my own time, I'm building <a href="https://github.com/khayman-dev/onhand-app" target="_blank" rel="noopener">OnHand</a>, an open-source inventory app for sewists and other makers. Take a photo or describe an item out loud, and it's saved. Photograph a pattern envelope, and the app reads its details and yardage charts for you. I'm the product owner, directing Claude Code, Anthropic's AI coding assistant, to build it.</p>
-
       <p>I trained as a mechanical engineer at Queen's University and later earned a master's in Organizational Leadership from St. Catherine University. My thesis research looked at how women can find sponsorship and advance into leadership in corporations.</p>
 
       <div class="values">
@@ -184,6 +199,38 @@
           <h3>Lift others up</h3>
           <p>I care about mentoring and developing people, and about opening doors for women moving into leadership.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>OnHand</h3>
+        <p class="project-tagline">An inventory app for makers, starting with sewing.</p>
+
+        <p>Sewists often lose track of what they already own. Is there enough navy cotton for this pattern? Which bin holds the zippers? OnHand keeps the whole stash in one place. Take a photo or describe an item out loud, and it's saved.</p>
+
+        <p>Photograph a pattern envelope, and the app reads its details and its yardage and measurement charts. Then it asks you to check just a few entries, so you can trust the rest.</p>
+
+        <p>A few years ago, this wasn't practical. AI couldn't reliably read a pattern envelope or turn a spoken description into details. Now it can, and that makes cataloging a whole sewing stash a realistic job.</p>
+
+        <p>I'm leading OnHand's product work, directing Claude Code, Anthropic's AI coding assistant. I set the requirements, make the design calls, review every change, and test each one on my phone.</p>
+
+        <p>OnHand is open source. Anyone can make their own copy, then use Claude Code to adapt it: different categories, other crafts, their own way of working.</p>
+
+        <p>Next, I'm adding a way to match patterns with the fabric and notions already in your stash, so you can plan projects around what you have.</p>
+
+        <ul class="tags">
+          <li>AI photo and voice capture</li>
+          <li>Claude API</li>
+          <li>Next.js</li>
+          <li>Supabase</li>
+          <li>Open source</li>
+        </ul>
+
+        <a class="project-link" href="https://github.com/khayman-dev/onhand-app" target="_blank" rel="noopener">See OnHand on GitHub →</a>
       </div>
     </section>
 
